@@ -31,27 +31,9 @@ struct hacker alessandro = {
 
 ## `0x01` &nbsp;·&nbsp; Expertise
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🧬 Low level**
-- `system-programming/`
-- `kernel-development/`
-- `reverse-engineering/`
-
-</td>
-<td width="50%" valign="top">
-
-**🛡️ Offense &amp; defense**
-- `game-hacking/`
-- `anticheat-bypass/`
-- `malware-analysis/`
-- `cybersecurity/`
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="./assets/expertise.svg" alt="expertise: system programming, kernel development, reverse engineering, game hacking, anticheat bypass, malware analysis, cybersecurity" width="100%" />
+</div>
 
 ## `0x02` &nbsp;·&nbsp; Toolchain
 
@@ -78,23 +60,23 @@ struct hacker alessandro = {
 
 ## `0x03` &nbsp;·&nbsp; Pinned projects
 
-| | project | what it does |
-|:-:|:--|:--|
-| 🎮 | [**D3D-Hijacker**](https://github.com/alessandromrc/D3D-Hijacker) | Custom DirectX renderer gateway for GTA V |
-| ⌨️ | [**omen-rgb-keyboard**](https://github.com/alessandromrc/omen-rgb-keyboard) | Linux kernel driver for HP OMEN RGB keyboards |
-| 🔧 | [**ACPI-Fix-for-HP-Omen-16-u0000sl**](https://github.com/alessandromrc/ACPI-Fix-for-HP-Omen-16-u0000sl) | DSDT fixes for HP OMEN laptops on Linux |
-| 🖥️ | [**dl380p-utils**](https://github.com/alessandromrc/dl380p-utils) | Make your DL380p Gen8 server actually pleasant to use |
-| 🛠️ | [**i686-elf-tools**](https://github.com/alessandromrc/i686-elf-tools) | Cross-compilation toolchain for WSL |
-| ⚡ | [**fastfetch-installer**](https://github.com/alessandromrc/fastfetch-installer) | One-shot installer script for Fastfetch |
+<p align="center">
+  <a href="https://github.com/alessandromrc/D3D-Hijacker"><img src="./assets/projects/D3D-Hijacker.svg" alt="D3D-Hijacker" width="49%" /></a>
+  <a href="https://github.com/alessandromrc/omen-rgb-keyboard"><img src="./assets/projects/omen-rgb-keyboard.svg" alt="omen-rgb-keyboard" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/alessandromrc/ACPI-Fix-for-HP-Omen-16-u0000sl"><img src="./assets/projects/ACPI-Fix-for-HP-Omen-16-u0000sl.svg" alt="ACPI-Fix-for-HP-Omen-16-u0000sl" width="49%" /></a>
+  <a href="https://github.com/alessandromrc/dl380p-utils"><img src="./assets/projects/dl380p-utils.svg" alt="dl380p-utils" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/alessandromrc/i686-elf-tools"><img src="./assets/projects/i686-elf-tools.svg" alt="i686-elf-tools" width="49%" /></a>
+  <a href="https://github.com/alessandromrc/fastfetch-installer"><img src="./assets/projects/fastfetch-installer.svg" alt="fastfetch-installer" width="49%" /></a>
+</p>
 
 ## `0x04` &nbsp;·&nbsp; Activity
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alessandromrc/alessandromrc/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alessandromrc/alessandromrc/output/snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/alessandromrc/alessandromrc/output/snake-dark.svg" width="100%" />
-</picture>
+<img alt="contribution snake" src="https://raw.githubusercontent.com/alessandromrc/alessandromrc/output/snake-dark.svg" width="100%" />
 </div>
 
 ## `0xFF` &nbsp;·&nbsp; Status
