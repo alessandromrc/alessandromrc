@@ -19,13 +19,11 @@
 ---
 
 ```c
-// ~/whoami.c
-struct hacker alessandro = {
-    .alias    = "alessandromrc",
-    .focus    = { "system programming", "reverse engineering", "kernel dev" },
-    .habitat  = "ring 0, occasionally ring 3",
-    .motto    = "A single bit can decide life or death",
-    .status   = STATUS_OPEN_TO_COLLAB,
+struct profile alessandro = {
+    .handle = "alessandromrc",
+    .focus  = { "system programming", "reverse engineering", "kernel development" },
+    .langs  = { "C", "C++", "x86/x64 asm", "Python" },
+    .web    = "https://moyai.one",
 };
 ```
 
@@ -72,12 +70,6 @@ struct hacker alessandro = {
   <a href="https://github.com/alessandromrc/i686-elf-tools"><img src="./assets/projects/i686-elf-tools.svg" alt="i686-elf-tools" width="49%" /></a>
   <a href="https://github.com/alessandromrc/fastfetch-installer"><img src="./assets/projects/fastfetch-installer.svg" alt="fastfetch-installer" width="49%" /></a>
 </p>
-
-## `0x04` &nbsp;·&nbsp; Activity
-
-<div align="center">
-<img alt="contribution snake" src="https://raw.githubusercontent.com/alessandromrc/alessandromrc/output/snake-dark.svg" width="100%" />
-</div>
 
 ## `0xFF` &nbsp;·&nbsp; Status
 
